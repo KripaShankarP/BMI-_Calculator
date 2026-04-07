@@ -1,0 +1,30 @@
+.container{
+    margin-left: 500px;
+    margin-top: 50px;
+    
+}
+h1{
+    margin-left: 50px;
+}
+
+input{
+    border-radius: 10px;
+    height: 20px;
+}
+
+button{
+    margin-left: 130px;
+    border-radius: 10px;
+    font-size: 20px;
+    height: 35px;
+    background-color: aqua;
+    
+}
+#result{
+    margin-left: 50px;
+    margin-top: 10px;
+}
+#guide{
+    margin-left:10px ;
+    font-size: 20px;
+}
