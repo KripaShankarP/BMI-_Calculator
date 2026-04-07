@@ -19,7 +19,7 @@ form.addEventListener('submit', (e) => {
         if (bmi < 18.6) {
             output.innerHTML = "you are under weight"
         } else if (bmi > 18.6 && bmi <= 24.9) {
-            output.innerHTML = 'your bmi is normal range'
+            output.innerHTML = 'your bmi is normal '
         } else if (bmi > 24.9) {
             output.innerHTML = 'you are over weighted'
         }
